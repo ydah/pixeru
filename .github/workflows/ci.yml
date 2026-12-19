@@ -56,7 +56,7 @@ jobs:
         run: |
           ruby -rrubygems/package -e 'spec = Gem::Package.new("pixeru-0.1.0.gem").spec; puts spec.files.sort'
       - name: Upload gem artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pixeru-gem
           path: pixeru-0.1.0.gem
