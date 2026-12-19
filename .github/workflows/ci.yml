@@ -80,9 +80,9 @@ jobs:
         run: |
           git clone --depth 1 --branch "$PICORUBY_REF" https://github.com/picoruby/picoruby.git "$PICORUBY_DIR"
           git -C "$PICORUBY_DIR" submodule update --init --depth 1 --recursive \
-            mrbgems/mruby-bin-mrbc2 \
-            mrbgems/mruby-compiler2 \
-            mrbgems/picoruby-mruby/lib/estalloc \
+            mrbgems/mruby-bin-mrbc \
+            mrbgems/mruby-compiler \
+            mrbgems/picoruby-machine/lib/estalloc \
             mrbgems/picoruby-mruby/lib/mruby \
             mrbgems/picoruby-mrubyc/lib/mrubyc
       - name: Write PicoRuby build config
